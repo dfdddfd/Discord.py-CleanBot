@@ -1,5 +1,5 @@
 #BOT CONFIG
-token = "토큰"
+token = "MTU2NDk3MDQ4ODkwMjU4NjM2OA.G8btC8.5xS-7hBHtP3HTbFXkkbn7SrOc-ZXXG_EwRa_Zk"
 prefix = "!"
 
 #NUKE CONFIG
